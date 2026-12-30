@@ -1,0 +1,6 @@
+{
+  "name": "Hostly — Party Planner Shopping Agent",
+  "description": "A local party planning and shopping assistant powered by a built-in entertaining catalog, smart quantity scaling, budget optimization, and prep checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
